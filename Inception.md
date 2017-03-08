@@ -30,7 +30,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Architecture
 
-![Deployment Diagram](https://drive.google.com/open?id=0B_XiEXUsU0kOWTExbnhMdURoNnc)
+![Deployment Diagram](http://i67.tinypic.com/29gd6zd.jpg)
 
 ### Testing Strategy
 
