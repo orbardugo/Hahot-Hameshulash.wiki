@@ -2,18 +2,19 @@
 
 ## Team Members
 <a href="https://github.com/orbardugo">
-<img src="https://avatars3.githubusercontent.com/u/1024025?v=3&s=400" alt="Linus Torvalds" width="100" height="100">
-<a href="https://github.com/douglascrockford">
-<img src="https://avatars0.githubusercontent.com/u/262641?v=3&s=400" alt="Douglas Crockford" width="100" height="100">
-<a href="https://github.com/jeresig">
-<img src="https://avatars1.githubusercontent.com/u/1615?v=3&s=400" alt="John Resig" width="100" height="100">
-<a href="https://github.com/schacon">
-<img src="https://avatars1.githubusercontent.com/u/70?v=3&s=400" alt="Scott Chacon" width="100" height="100">
-<a href="https://github.com/jlord">
-<img src="https://avatars2.githubusercontent.com/u/1305617?v=3&s=400" alt="Jessica Lord" width="100" height="100"><sup>1</sup>
+<img src="https://avatars0.githubusercontent.com/u/26038308?v=3&u=e1fa6462222eb0255d4d6964ee822650f46efd66&s=400" alt="Or Bardugo" width="100" height="100">
+<a href="https://github.com/AvivSan90">
+<img src="https://avatars2.githubusercontent.com/u/26038335?v=3&s=460" alt="Aviv Sanilevich" width="100" height="100">
+<a href="https://github.com/rubenaz">
+<img src="https://avatars1.githubusercontent.com/u/26063389?v=3&s=460" alt="Ruben Azoulay" width="100" height="100">
+<a href="https://github.com/sabagsapir">
+<img src="https://avatars2.githubusercontent.com/u/7521986?v=3&s=460" alt="Sapir Sabag" width="100" height="100">
+<a href="https://github.com/LevyIdan">
+<img src="https://avatars1.githubusercontent.com/u/26045392?v=3&s=460" alt="Idan Levy" width="100" height="100"><sup>1</sup>
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
+We are 4 man and 1 woman, our age range is 26, Aviv do not use Mac,
+Ruben is new immigrant from Nice,France.
 
 ## Client
 
@@ -22,14 +23,21 @@ We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
 
 ## Team Values
 
-0. A
-0. B
-0. C
+As contributors and maintainers of this project, we pledge to respect all people who contribute through reporting issues, posting feature requests, updating documentation, submitting pull requests or patches, and other activities.
+
+We are committed to making participation in this project a harassment-free experience for everyone, regardless of level of experience, gender, gender identity and expression, sexual orientation, disability, personal appearance, body size, race, ethnicity, age, or religion.
+
+Examples of unacceptable behavior by participants include the use of sexual language or imagery, derogatory comments or personal attacks, trolling, public or private harassment, insults, or other unprofessional conduct.
+
+Project maintainers have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct. Project maintainers who do not follow the Code of Conduct may be removed from the project team.
+
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported by opening an issue or contacting one or more of the project maintainers.
+
+This Code of Conduct is adapted from the Contributor Covenant, version 1.0.0, available from http://contributor-covenant.org/version/1/0/0/
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/project/repo)
+We discuss development at our [gitter channel](https://gitter.im/Hahot-Hameshulash/Lobby)
+We discuss development at our whatsapp group.
+Please post suggestions and bug report as issues. 
 
-Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
 
-
-<sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
