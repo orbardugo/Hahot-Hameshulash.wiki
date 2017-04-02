@@ -14,12 +14,12 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Planning
 
-Iteration 0 : Complete until 4.4.17
-Iteration 1 : Complete until 26.4.17
-Iteration 2 : Complete until 7.5.17
-Iteration 3 : Complete until 22.5.17
-Iteration 4 : Complete until 15.6.17
-Iteration 5 : (Additional)Complete until 28.6.17
+* Iteration 0 : Complete until 4.4.17
+* Iteration 1 : Complete until 26.4.17
+* Iteration 2 : Complete until 7.5.17
+* Iteration 3 : Complete until 22.5.17
+* Iteration 4 : Complete until 15.6.17
+* Iteration 5 : (Additional)Complete until 28.6.17
 
 ### Risk Management
 
