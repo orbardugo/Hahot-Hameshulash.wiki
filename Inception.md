@@ -13,11 +13,11 @@ Iteration 4 :  Integrate between the DB to the Design app.
 Iteration 5 :  Adding additional features, given we had left enough time
 ### Initial Planning
 
-Iteration 0 : Complete until 4.4.17
-Iteration 1 : Complete until 26.4.17
-Iteration 2 : Complete until 7.5.17
-Iteration 3 : Complete until 22.5.17
-Iteration 4 : Complete until 15.6.17
+Iteration 0 : Complete until 4.4.17</br>
+Iteration 1 : Complete until 26.4.17</br>
+Iteration 2 : Complete until 7.5.17</br>
+Iteration 3 : Complete until 22.5.17</br>
+Iteration 4 : Complete until 15.6.17</br>
 Iteration 5 : (Additional)Complete until 28.6.17
 
 ### Risk Management
