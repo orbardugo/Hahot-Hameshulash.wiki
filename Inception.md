@@ -37,6 +37,9 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Tools
 
+* Microsoft Excel
+* Eclipse
+
 ### Deployment
 
 ### Version Control
