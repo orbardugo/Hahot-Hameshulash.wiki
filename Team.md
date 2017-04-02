@@ -13,8 +13,8 @@
 <img src="https://avatars1.githubusercontent.com/u/26045392?v=3&s=460" alt="Idan Levy" width="100" height="100"><sup>1</sup>
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 26, Aviv do not use Mac,
-Ruben is new immigrant from Nice,France.
+We are 4 man and 1 woman, our age range is 26,
+Ruben is new immigrant from Nice,France, two of us already working and they have some experience.
 
 ## Client
 
