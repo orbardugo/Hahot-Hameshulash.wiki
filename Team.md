@@ -13,8 +13,10 @@
 <img src="https://avatars1.githubusercontent.com/u/26045392?v=3&s=460" alt="Idan Levy" width="100" height="100"><sup>1</sup>
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 26,
-Ruben is new immigrant from Nice,France, two of us already working and they have some experience.
+We are 4 man and 1 woman, our age range is 26,each of us came from a different background, grow up in a different neighborhood in Jerusalem, Ruben is new immigrant from Nice,France.
+Two of us already experienced at software development.
+Each and every member of our group is a B.Sc student in software engineering at Azrieli JCE.
+In our group every team member has his strengths and weaknesses, have exprience or not, and a big par of our misson is to emphasize and leverage each and every strength.
 
 ## Client
 
