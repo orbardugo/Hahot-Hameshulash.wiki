@@ -49,8 +49,6 @@ Capability:
 | 6 | Work on exist DB | High | We will custom our app to the DB  |
 | 7 | The clien have a lot requierments | Medium | We ask the client to give us the must emergent requierments |
 
-#### Security
+## 6. User manual
 
-### Initial Test Plan (optional)
-
-### Wireframes
+## 7. Tests plan Wireframes
