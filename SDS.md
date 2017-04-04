@@ -1,7 +1,8 @@
 # SDS - Software Design Specification
 
-## 1.Main Product Features & Capabilities
+##  1. Main Product Features & Capabilities
 ### Introduction Document Goals
+
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
 - [[user manual]]
