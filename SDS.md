@@ -48,16 +48,18 @@ The user will insert in the form all the information necessary to create a repor
 - The App will use an aranged excel file that will contain all data.
 
 ## 5. Risk Management
+1- Low
+3- High
 
-|   | Risk | Severity | Response |
-|---|------|----------|----------|
-| 1 | Competitors | High | Work first on new feature |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | Low | Diversity will help us overcome problems |
-| 4 | Team's experience | Medium | helping each other and helping by internet |
-| 5 | App usage | Medium | Make it too easier to use then excel |
-| 6 | Work on exist DB | High | We will custom our app to the DB  |
-| 7 | The client have a lot requirements | Medium | We ask the client to give us the must emergent requierments |
+|   | Risk | Severity | Probability | Response |
+|---|------|----------|-------------|----------|
+| 1 | Competitors | 3| 1 |Work first on new feature |
+| 2 | New Technology | 2| 1|Take an online Mean course<br/> Build Prototype |
+| 3 | New Team | 1| 2 |Diversity will help us overcome problems |
+| 4 | Team's experience | 2| 3|helping each other and helping by internet |
+| 5 | App usage | 2| 2 |Make it too easier to use then excel |
+| 6 | Work on exist DB | 3| 3|We will custom our app to the DB  |
+| 7 | The client have a lot requirements | 2| 2 |We ask the client to give us the must emergent requierments |
 
 ## 6. User manual
 - [User Manual](https://github.com/orbardugo/Hahot-Hameshulash/wiki/User-Manual)
