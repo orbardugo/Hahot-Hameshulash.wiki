@@ -25,7 +25,7 @@ Capability:
 - [SRS](https://github.com/orbardugo/Hahot-Hameshulash/wiki/srs)
 - [[SDS Review Summary]]
 
-## UML Modeling
+## 2. UML Modeling
 (Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
 ### Deployment Diagrams
@@ -37,6 +37,17 @@ Capability:
 ### Persistence
 
 ### Non-functional Requirements
+### 5. Risk Management
+
+|   | Risk | Severity | Response |
+|---|------|----------|----------|
+| 1 | Competitors | High | Work first on new feature |
+| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
+| 3 | New Team | Low | Diversity will help us overcome problems |
+| 4 | Team's experience | Medium | helping each other and helping by internet |
+| 5 | App usage | Medium | Make it too easier to use then excel |
+| 6 | Work on exist DB | High | We will custom our app to the DB  |
+| 7 | The clien have a lot requierments | Medium | We ask the client to give us the must emergent requierments |
 
 #### Security
 
