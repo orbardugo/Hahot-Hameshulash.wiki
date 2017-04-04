@@ -9,17 +9,15 @@
 - Priority arranging using risks and demands charts.
 - Keeping our project’s code simple and nun cumbersome.
 
-Capabilities:
+Capability:
 
-|   | Risk | Severity | Response |
+|   | Ability | Risk | Description|
 |---|------|----------|----------|
-| 1 | Competitors | High | Work first on new feature |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | Low | Diversity will help us overcome problems |
-| 4 | Team's experience | Medium | helping each other and helping by internet |
-| 5 | App usage | Medium | Make it too easier to use then excel |
-| 6 | Work on exist DB | High | We will custom our app to the DB  |
-| 7 | The clien have a lot requierments | Medium | We ask the client to give us the must emergent requierments |
+| 1 | Analyze the main database| High | Reading an Excel file that contains all database |
+| 2 | Creating Queries | High| Filter the data from the database according to demands |
+| 3 | Generate GUI forms| High| Creating GUI forms that will represent the queries from database |
+| 4 | Generate Reports| Medium | Creating a detailed report from the queries results |
+| 5 | App usage | Medium | Keeping user experience simple |
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
