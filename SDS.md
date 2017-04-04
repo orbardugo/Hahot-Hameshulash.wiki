@@ -21,8 +21,8 @@ Capability:
 
 ## Related Documentation
 - [Risk Management](https://github.com/orbardugo/Hahot-Hameshulash/wiki/Inception)
-- [[Team]](https://github.com/orbardugo/Hahot-Hameshulash/wiki/Team)
-- [[SRS]] (https://github.com/orbardugo/Hahot-Hameshulash/wiki/srs)
+- [Team](https://github.com/orbardugo/Hahot-Hameshulash/wiki/Team)
+- [SRS] (https://github.com/orbardugo/Hahot-Hameshulash/wiki/srs)
 - [[SDS Review Summary]]
 
 ## UML Modeling
