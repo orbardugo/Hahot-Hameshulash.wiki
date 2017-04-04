@@ -38,6 +38,10 @@ Capability:
   All database is currently saved in Hahot-Hameshulash organization using a main Excel file that contains all of the information required about the youthful.
 
 ## 4. Non-functional Requirements
+-The user interface will be simple and intuitive for use.
+-The user will not need to register to the system.
+-The App will use an aranged excel file that will contain all data.
+
 ## 5. Risk Management
 
 |   | Risk | Severity | Response |
