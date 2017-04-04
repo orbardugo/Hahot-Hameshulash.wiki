@@ -51,5 +51,6 @@ Capability:
 | 7 | The clien have a lot requierments | Medium | We ask the client to give us the must emergent requierments |
 
 ## 6. User manual
+- [User Manual](https://github.com/orbardugo/Hahot-Hameshulash/wiki/User-Manual)
 
 ## 7. Tests plan Wireframes
