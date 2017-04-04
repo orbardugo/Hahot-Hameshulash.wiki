@@ -54,7 +54,7 @@ Capability:
 | 4 | Team's experience | Medium | helping each other and helping by internet |
 | 5 | App usage | Medium | Make it too easier to use then excel |
 | 6 | Work on exist DB | High | We will custom our app to the DB  |
-| 7 | The clien have a lot requierments | Medium | We ask the client to give us the must emergent requierments |
+| 7 | The client have a lot requirements | Medium | We ask the client to give us the must emergent requierments |
 
 ## 6. User manual
 - [User Manual](https://github.com/orbardugo/Hahot-Hameshulash/wiki/User-Manual)
