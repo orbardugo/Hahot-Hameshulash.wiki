@@ -31,7 +31,8 @@ Capability:
 ### Deployment Diagrams
 
 ### Sequence Diagrams
-https://drive.google.com/open?id=0B08ZA_VN6s7RYzgzN2wzMmxpeGs
+![Sequence Diagram](https://drive.google.com/open?id=0B08ZA_VN6s7RYzgzN2wzMmxpeGs)
+
 ### State Diagrams
 
 ## 3. Persistence
