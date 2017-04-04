@@ -20,7 +20,7 @@ Capability:
 | 5 | App usage | Medium | Keeping user experience simple |
 
 ## Related Documentation
-- [Risk Management](./inception#risk-management)
+- [Risk Management](https://github.com/orbardugo/Hahot-Hameshulash/wiki/Inception)
 - [[user manual]]
 - [[sds]]
 - [[SDS Review Summary]]
