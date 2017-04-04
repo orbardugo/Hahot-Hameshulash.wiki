@@ -53,4 +53,5 @@ Capability:
 ## 6. User manual
 - [User Manual](https://github.com/orbardugo/Hahot-Hameshulash/wiki/User-Manual)
 
-## 7. Tests plan Wireframes
+## 7. Tests plan
+In order to make sure that our program will create genuine reports and will show the correct and realistic statistics, there is a need in tests that will verify this issue.  
