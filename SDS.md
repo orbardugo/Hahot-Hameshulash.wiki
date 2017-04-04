@@ -27,9 +27,9 @@ Capability:
 
 ## 2. UML Modeling
 ### Class Diagrams
-![](http://i64.tinypic.com/21mdy4o.jpg)
-### Deployment Diagrams
 
+### ERD Diagrams
+![](http://i64.tinypic.com/21mdy4o.jpg)
 ### Sequence Diagrams
 ![Sequence Diagram](https://drive.google.com/open?id=0B08ZA_VN6s7RYzgzN2wzMmxpeGs)
 
