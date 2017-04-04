@@ -26,18 +26,18 @@ Capability:
 - [[SDS Review Summary]]
 
 ## 2. UML Modeling
-(Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
+### Class Diagrams
 
 ### Deployment Diagrams
 
-### CRC Cards & Class Diagrams
+### Sequence Diagrams
 
-### Behaviour : Sequence and/or State Diagrams
+### State Diagrams
 
-### Persistence
+## 3. Persistence
 
-### Non-functional Requirements
-### 5. Risk Management
+## 4. Non-functional Requirements
+## 5. Risk Management
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
