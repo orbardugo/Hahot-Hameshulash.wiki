@@ -2,6 +2,11 @@
 
 ##  1. Main Product Features & Capabilities
 ### Introduction Document Goals
+- This document will assist in arraigning our project by implement UMLs and charts.   
+- Using UML charts we will be able to split our tasks between the team members.
+- Keeping our project medullary – open for extension but close for modifications by creating UML diagrams.
+- Priority arranging using risks and demands charts.
+- Keeping our project’s code simple and nun cumbersome.
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
