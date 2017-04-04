@@ -64,5 +64,6 @@ The user will insert in the form all the information necessary to create a repor
 
 ## 7. Tests plan
 In order to make sure that our program will create genuine reports and will show the correct and realistic statistics, there is a need in tests that will verify this issue.</br>
-- After insert a new person to the BD there is a need to verify that all data was fully uploaded.
+- After insert a new person to the BD there is a need to verify that all data was fully and correctly uploaded.
 - Generate the correct query according to the form's information.
+- Creating a genuine report that reflects the correct information. 
