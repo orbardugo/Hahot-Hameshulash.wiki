@@ -51,15 +51,15 @@ The user will insert in the form all the information necessary to create a repor
 1- Low
 3- High
 
-|   | Risk | Severity | Probability | Response |
-|---|------|----------|-------------|----------|
-| 1 | Competitors | 3| 1 |Work first on new feature |
-| 2 | New Technology | 2| 1|Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | 1| 2 |Diversity will help us overcome problems |
-| 4 | Team's experience | 2| 3|helping each other and helping by internet |
-| 5 | App usage | 2| 2 |Make it too easier to use then excel |
-| 6 | Work on exist DB | 3| 3|We will custom our app to the DB  |
-| 7 | The client have a lot requirements | 2| 2 |We ask the client to give us the must emergent requierments |
+|   | Risk | Severity | Probability | Response |Treatment Program |
+|---|------|----------|-------------|----------|------------------|
+| 1 | Competitors | 3| 1 |Work first on new feature ||
+| 2 | New Technology | 2| 1|Take an online Mean course<br/> Build Prototype |support all versions of Microsoft Office|
+| 3 | New Team | 1| 2 |Diversity will help us overcome problems |1.Learn to work together as a team 2.Work on our communicate|
+| 4 | Team's experience | 2| 3|helping each other and helping by internet |1.Learn to work with new libraries on the flight. 2.assist our lecturer 3.google|
+| 5 | App usage | 2| 2 |Make it too easier to use then excel |We will make prototype and present it to our clients|
+| 6 | Work on exist DB | 3| 3|We will custom our app to the DB  |We will create Dedicated DB|
+| 7 | The client have a lot requirements | 2| 2 |We ask the client to give us the must emergent requierments |We will have a lot of meetings with the client, and we will be in continuous communication|
 
 ## 6. User manual
 - [User Manual](https://github.com/orbardugo/Hahot-Hameshulash/wiki/User-Manual)
