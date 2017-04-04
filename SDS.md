@@ -1,6 +1,14 @@
 # SDS - Software Design Specification
 
 ##  1. Main Product Features & Capabilities
+
+##Capabilities:
+
+
+***
+
+
+
 ### Introduction Document Goals
 - This document will assist in arraigning our project by implement UMLs and charts.   
 - Using UML charts we will be able to split our tasks between the team members.
