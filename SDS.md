@@ -35,6 +35,7 @@ Capability:
 ### State Diagrams
 
 ## 3. Persistence
+  All database is currently saved in Hahot-Hameshulash organization using a main Excel file that contains all of the information required about the youthful.
 
 ## 4. Non-functional Requirements
 ## 5. Risk Management
