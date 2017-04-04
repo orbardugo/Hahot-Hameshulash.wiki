@@ -31,7 +31,7 @@ Capability:
 ### ERD Diagrams
 ![ERD](http://i64.tinypic.com/21mdy4o.jpg)
 ### Sequence Diagrams
-![Sequence Diagram](http://tinypic.com?ref=2ng5wmg)
+![Sequence Diagram](http://i65.tinypic.com/2ng5wmg.jpg)
 
 ### State Diagrams
 
