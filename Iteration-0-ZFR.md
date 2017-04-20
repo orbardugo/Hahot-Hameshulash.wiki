@@ -3,11 +3,11 @@
 ## Iteration Goals
 - [x] Version Control
 - [ ] Create prototype #6  
-- [x] User Manual
+- [x] [User Manual](https://github.com/orbardugo/Hahot-Hameshulash/wiki/user-manual)
 - [x] [Readme - for new development](https://github.com/orbardugo/Hahot-Hameshulash/blob/master/README.md#development)
-- [x] Create new labels
+- [x] [Create new labels](https://github.com/orbardugo/Hahot-Hameshulash/labels)
 - [x] Create schedule tasks - new project
-- [ ] Next Iteration's planning
+- [ ]  Next Iteration's planning
 - [x] Read from XLSX file into the database
 
 ## Team Roles
