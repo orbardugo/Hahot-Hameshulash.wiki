@@ -40,4 +40,4 @@ The user will insert in the form all the information necessary to create a repor
 ### Process, Methods & Tools
  - Eclipse
  - XLSX file
-## Next [[Iter1-MVP-XXX]] Planning
+## Next [Iteration 1](https://github.com/orbardugo/Hahot-Hameshulash/wiki/Iteration-1---MVP-Generate-Queries)
