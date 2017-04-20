@@ -29,6 +29,14 @@ All Documentation are in .cs files in the project
 Meeting schedule for 23/4 10:00 with Hadas
 
 ## Retrospective
+### Class Diagrams
+![](http://i65.tinypic.com/2qvbdx0.png)
+### ERD Diagrams
+![ERD](http://i64.tinypic.com/21mdy4o.jpg)
+### Sequence Diagrams
+The user will insert in the form all the information necessary to create a report. once the form is full a query will be created and the main table will be sorted by this query.
+   
+![Sequence Diagram](http://i65.tinypic.com/2ng5wmg.jpg)
 
 ### Process, Methods & Tools
 
