@@ -9,7 +9,6 @@
 - [x] Create schedule tasks - new project
 - [ ] Next Iteration's planning
 - [x] Read from XLSX file into the database
-- [ ] Create GUI main form
 
 ## Team Roles
 
@@ -39,5 +38,6 @@ The user will insert in the form all the information necessary to create a repor
 ![Sequence Diagram](http://i65.tinypic.com/2ng5wmg.jpg)
 
 ### Process, Methods & Tools
-
+ - Eclipse
+ - XLSX file
 ## Next [[Iter1-MVP-XXX]] Planning
