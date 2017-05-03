@@ -19,10 +19,13 @@
 
 #### Total Estimation
 25/4/17
-#### Screen shots
-![](https://cdn.pbrd.co/images/6z588iLvk.png)
+#### Prototype
+![Open Screen](http://i63.tinypic.com/29wvepe.jpg)
 
-![](https://cdn.pbrd.co/images/6zjRvLPOx.jpg)
+![Choose File](http://i63.tinypic.com/s28inb.jpg)
+
+![Main Screen](http://i67.tinypic.com/34zwxf8.jpg)
+
 ## Documentation
 All Documentation are in .cs files in the project
 
