@@ -40,6 +40,13 @@ The user will insert in the form all the information necessary to create a repor
 ![Sequence Diagram](http://i65.tinypic.com/2ng5wmg.jpg)
 
 ### Process, Methods & Tools
- - Eclipse
+ - Visual Studio 2015 
  - XLSX file
 ## Next [Iteration 1](https://github.com/orbardugo/Hahot-Hameshulash/wiki/Iteration-1---MVP-Generate-Queries)
+
+- Open new git project on Visual Studio 2015, and share with all the team members, every one will try to make change,push and pull to learn how to use.
+
+- Create an open screen, load a xlsx file, and convert the table to list of <Person>.
+
+- Create main screen, create query and output to label at screen.
+
