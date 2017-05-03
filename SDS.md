@@ -25,7 +25,7 @@
 
 ## 2. UML Modeling
 ### Class Diagrams
-![](http://i65.tinypic.com/2qvbdx0.png)
+![](http://i63.tinypic.com/2n9c7s0.png)
 ### ERD Diagrams
 ![ERD](http://i64.tinypic.com/21mdy4o.jpg)
 ### Sequence Diagrams
