@@ -1,4 +1,4 @@
-# SDS - Software Design Specification
+# SDS - Software Design Specification ![](http://i68.tinypic.com/rkn12q.png)
 
 ### Introduction Document Goals
 - This document will assist in arraigning our project by implement UMLs and charts.   
