@@ -1,0 +1,1 @@
+![](http://telcoloyalty-forum.ru/fr/const.jpg)
