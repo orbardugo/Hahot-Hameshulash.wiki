@@ -15,6 +15,7 @@ we will start to build the first screens.
 
 
 ## Task Mangement
+[Task Board](https://github.com/orbardugo/Hahot-Hameshulash/projects/2) <br/>[Issues](https://github.com/orbardugo/Hahot-Hameshulash/issues)
 
 ## Summary 
 At iteration 0 we think that we will work with java and eclipse,
