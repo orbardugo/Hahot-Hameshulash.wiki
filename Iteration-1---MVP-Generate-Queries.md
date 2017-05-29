@@ -1,17 +1,31 @@
 ### iteration 1 - Generating Queries and Basic design
 
 ## Iterations Goals
-in this iteration we will focus on generate queries from the Database.
+in this iteration we will focus on generate queries from the Database and create a basic design.
+* genrate gender query
+* generate age query
+* generate cities query
+* generate alcoholusage query
+* create a form that will present the queries selection.
+* create a form that present the result for the queries.
+* create 
+
+##  Team rules
+there is no clear division, every team member can do any task.
+this rule create a dynamicly work. 
+
+## Task Mangement
+link to issues ...
 
 
-## team rules
-
-
-## task mangement
-
-## summary 
+## Summary
+ in the last iteration all the tasks completed, therefor none of the task of last iteration not moved to this iteration.
+our infrastructures created propertley, we succseded to read the XLSX file and create a basic query.
 
 ## meeting summary
+###Example file 
+
+asked for change in the demands
 
 ## code review
 
