@@ -1,2 +1,23 @@
-# iteration 1 - Generating Queries
+### iteration 1 - Generating Queries
+in this iteration we will focus on gen
+
+
+## Iterations Goals
+
+
+## team rules
+
+
+## task mangement
+
+## summary 
+
+## meeting summary
+
+## code review
+
+## documentation
+
+## next iter2
+
 
