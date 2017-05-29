@@ -1,4 +1,4 @@
-### iteration 1 - start the project and create the infrastructures of the project
+### Iteration 1 - start the project and create the infrastructures of the project
 
 In this iteration we will Open new git project on Visual Studio 2015, and share with all the team members, every one will try to make change,push and pull to learn how to use.
 we will start to build the first screens.
@@ -11,20 +11,20 @@ we will start to build the first screens.
 * Create a basic query.
 * Show the list on the screen
 
-## team rules
+## Team Rules
 
 
-## task mangement
+## Task Mangement
 
-## summary 
+## Summary 
 At iteration 0 we think that we will work with java and eclipse,
 after we create the prototype on Java, we found that in c# and visual studio its easier.
 after we meet the exerciser we understand that the project requirements are bigger than we thought, so we need to meet with the costumers and check what is the main requirements they want. 
 
-## code review
+## Code Review
 there is no code in iter 0.
 
-## documentation
+## Documentation
 
 ### Manuals:
 [User Manual](https://github.com/orbardugo/Hahot-Hameshulash/wiki/User-Manual)<br/>
@@ -32,7 +32,7 @@ there is no code in iter 0.
 
 
 
-## next iter2
+## Next Iter2
 
 
 
