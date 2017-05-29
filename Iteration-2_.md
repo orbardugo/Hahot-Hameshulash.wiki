@@ -24,7 +24,10 @@ our infrastructures created propertley, we succseded to read the XLSX file and c
 
 ## meeting summary
 * Example file 
+we asked for an example XLSX file to be aligned with the company.
 * Change in the demands
+in the first demand we needed to create an entire system for the company that incuded queries form and entire system managments(Data Base etc).
+we manged to focus only on the query generator and publish results.
 
 
 ## code review
