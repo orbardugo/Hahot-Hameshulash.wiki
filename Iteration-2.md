@@ -17,7 +17,7 @@ this rule create a dynamicly work.
 link to issues [here ](https://github.com/orbardugo/Hahot-Hameshulash/issues)<br/>
 link to the board [here](https://github.com/orbardugo/Hahot-Hameshulash/projects/2)<br/>
 
-<a href="https://ibb.co/bGz2ca"><img src="https://thumb.ibb.co/bGz2ca/iter1.png" alt="iter1" border="0"></a>
+<a href="https://ibb.co/bGz2ca"><img src="https://preview.ibb.co/eiaKOF/iter1.png" alt="iter1" border="0"></a><br /><br />
 
 ## Summary
  in the last iteration all the tasks completed, therefor none of the task of last iteration not moved to this iteration.
