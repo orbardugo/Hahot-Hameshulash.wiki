@@ -23,7 +23,8 @@ link to issues ...
 our infrastructures created propertley, we succseded to read the XLSX file and create a basic query.
 
 ## meeting summary
-###Example file 
+* Example file 
+we asked for an exmple file that we can work with to be allined 
 
 asked for change in the demands
 
