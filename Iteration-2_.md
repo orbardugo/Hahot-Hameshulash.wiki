@@ -24,9 +24,8 @@ our infrastructures created propertley, we succseded to read the XLSX file and c
 
 ## meeting summary
 * Example file 
-we asked for an exmple file that we can work with to be allined 
+* Change in the demands
 
-asked for change in the demands
 
 ## code review
 
