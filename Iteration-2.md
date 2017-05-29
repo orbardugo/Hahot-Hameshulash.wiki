@@ -46,4 +46,4 @@ we manged to focus only on the query generator and publish results.
        <br/> - Criminal Record
       <br/>  - Occupation
       <br/>  - attendance
-6.Add graphics of specific queries
+<br/>6.Add graphics of specific queries
