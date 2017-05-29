@@ -17,13 +17,17 @@ we will start to build the first screens.
 ## task mangement
 
 ## summary 
+At iteration 0 we think that we will work with java and eclipse,
+after we create the prototype on Java, we found that in c# and visual studio its easier.
+after we meet the exerciser we understand that the project requirements are bigger than we thought, so we need to meet with the costumers and check what is the main requirements they want. 
 
 ## code review
+there is no code in iter 0.
 
 ## documentation
 
 ### Manuals:
-[User Manual](https://github.com/orbardugo/Hahot-Hameshulash/wiki/User-Manual)
+[User Manual](https://github.com/orbardugo/Hahot-Hameshulash/wiki/User-Manual)<br/>
 [Development Manual](https://github.com/orbardugo/Hahot-Hameshulash/wiki/Development-manual)
 
 
