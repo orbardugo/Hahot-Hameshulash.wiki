@@ -14,8 +14,8 @@ there is no clear division, every team member can do any task.
 this rule create a dynamicly work. 
 
 ## Task Mangement
-link to issues ...
-
+link to issues [here ](https://github.com/orbardugo/Hahot-Hameshulash/issues)
+link to the board [here](https://github.com/orbardugo/Hahot-Hameshulash/projects/2)
 
 ## Summary
  in the last iteration all the tasks completed, therefor none of the task of last iteration not moved to this iteration.
