@@ -30,8 +30,8 @@ we manged to focus only on the query generator and publish results.
 
 
 
-
-## Next iterataion
+## Retrospective
+### Next iterataion
 * improve the design
 * add new queries
 * add graphics of specfic queries
