@@ -7,7 +7,7 @@ in this iteration we will focus on generate queries from the Database and create
 * generate alcoholusage query
 * create a form that will present the queries selection.
 * create a form that present the result for the queries.
-* create 
+* create a form to select the XLSX file
 
 ##  Team rules
 there is no clear division, every team member can do any task.
