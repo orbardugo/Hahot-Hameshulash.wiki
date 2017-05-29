@@ -23,6 +23,7 @@ link to the board [here](https://github.com/orbardugo/Hahot-Hameshulash/projects
  in the last iteration all the tasks completed, therefor none of the task of last iteration not moved to this iteration.
 our infrastructures created propertley, we succseded to read the XLSX file and create a basic query.
 
+
 ## Meeting Summary
 * Example file<br/> 
 we asked for an example XLSX file to be aligned with the company.
@@ -31,7 +32,7 @@ in the first demand we needed to create an entire system for the company that in
 we manged to focus only on the query generator and publish results.
 
 
-
+<a href="https://ibb.co/d7CAVv"><img src="https://preview.ibb.co/maj2ca/first_version.png" alt="first_version" border="0"></a>
 ## Retrospective
 ### Next iterataion
 * improve the design
