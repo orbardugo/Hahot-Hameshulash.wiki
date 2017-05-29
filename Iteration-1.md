@@ -18,7 +18,8 @@ we will start to build the first screens.
 [Task Board](https://github.com/orbardugo/Hahot-Hameshulash/projects/2) <br/>[Issues](https://github.com/orbardugo/Hahot-Hameshulash/issues)
 <br/>
 iter 0:
-<a href="https://ibb.co/ghLaxa"><img src="https://preview.ibb.co/jfojqv/iter0.png" alt="iter0" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>unlimited image hosting</a><br />
+<br/>
+<a href="https://ibb.co/ghLaxa"><img src="https://preview.ibb.co/jfojqv/iter0.png" alt="iter0" border="0"></a><br /><br />
 
 ## Summary 
 At iteration 0 we think that we will work with java and eclipse,
