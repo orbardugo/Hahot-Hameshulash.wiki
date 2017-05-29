@@ -13,6 +13,9 @@
 ## Team Roles
 
 ## Task Management
+
+<a href="https://ibb.co/ghLaxa"><img src="https://preview.ibb.co/jfojqv/iter0.png" alt="iter0" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>unlimited image hosting</a><br />
+
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 - [Create ZFR Wiki page](https://github.com/orbardugo/Hahot-Hameshulash/issues/7)
 - [Create prototype](https://github.com/orbardugo/Hahot-Hameshulash/issues/6)
