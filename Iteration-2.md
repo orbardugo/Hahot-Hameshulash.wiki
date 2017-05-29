@@ -29,9 +29,7 @@ in the first demand we needed to create an entire system for the company that in
 we manged to focus only on the query generator and publish results.
 
 
-## code review
 
-## documentation
 
 ## Next iterataion
 * improve the design
