@@ -39,5 +39,12 @@ there is no code in iter 0.
 
 ## Next Iter2
 
+genrate gender query
+generate age query
+generate cities query
+generate alcoholusage query
+create a form that will present the queries selection.
+create a form that present the result for the queries.
+create a form to select the XLSX file
 
 
