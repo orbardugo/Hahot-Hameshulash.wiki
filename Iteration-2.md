@@ -35,6 +35,15 @@ we manged to focus only on the query generator and publish results.
 <a href="https://ibb.co/d7CAVv"><img src="https://preview.ibb.co/maj2ca/first_version.png" alt="first_version" border="0"></a>
 ## Retrospective
 ### Next iterataion
-* improve the design
-* add new queries
-* add graphics of specfic queries
+1. improve the design
+2. add new queries
+3. add graphics of specfic queries
+4. Improve the design
+5. Add new queries:
+        * Drugusual
+        * Religion
+        * External contact
+        * Criminal Record
+        * Occupation
+        * attendance
+6.Add graphics of specific queries
