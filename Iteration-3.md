@@ -1,23 +1,37 @@
-### iteration 3 - 
+# iteration 3
 
 
 
-## Iterations Goals
+## Iteration Goals
+
+* Improve the design 
+* Add new queries:
+  - Drugusual
+  - Religion
+  - External contact
+  - Criminal Record
+  - Occupation
+  - attendance
+* Add graphics of specific queries 
 
 
-## team rules
+## Team Roles
 
+There is no clear division, every team member can do any task.
+This rule create a dynamicly work.
 
-## task mangement
+## Task Management
 
-## summary 
+## Summary 
+In the last iteration we did and completed all the tasks of the last iteration , we finished all the queries (of the last interation) and improved the design of the program.However we need to Add queries again and to improve the design (again).
 
-## meeting summary
+## Retrospective
 
-## code review
+## Next Iteration 
+* Tests:
+   - on each queries 
+   - check if the design is the same design on all computer(accord to the size)
+* export graph to pdf 
 
-## documentation
-
-## next iter4
 
 
