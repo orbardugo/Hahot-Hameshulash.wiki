@@ -40,10 +40,10 @@ we manged to focus only on the query generator and publish results.
 3. add graphics of specfic queries
 4. Improve the design
 5. Add new queries:
-        * Drugusual
-        * Religion
-        * External contact
-        * Criminal Record
-        * Occupation
-        * attendance
+        - Drugusual
+        - Religion
+        - External contact
+        - Criminal Record
+        - Occupation
+        - attendance
 6.Add graphics of specific queries
