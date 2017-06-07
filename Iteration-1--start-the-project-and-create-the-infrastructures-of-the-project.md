@@ -13,6 +13,7 @@ we will start to build the first screens.
 
 ## Team Rules
 
+there is no clear division, every team member can do any task. this rule create a dynamicly work.
 
 ## Task Mangement
 [Task Board](https://github.com/orbardugo/Hahot-Hameshulash/projects/2) <br/>[Issues](https://github.com/orbardugo/Hahot-Hameshulash/issues)
