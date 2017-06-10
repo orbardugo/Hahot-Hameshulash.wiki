@@ -26,6 +26,19 @@ In the last iteration we did and completed all the tasks of the last iteration ,
 
 <a href="https://ibb.co/kk0JYF"><img src="https://preview.ibb.co/mJbstF/graph.jpg" alt="graph" border="0"></a>
 
+we met with the customers and we presented them the app, they were very Satisfied!
+they told us that the app is very simple to use even for people that no have any technical knowlage.
+on the meeting they ask for few more things:
+* Adding count of rows in result table
+* Adding option to print ther reports
+* Adding total amount of arrivals query
+* Changing "city" query to "area" query
+* Adding percentage or\and count option to charts results
+
+we asked for them to give us a new excel file with some fixes we need.
+We got a final meeting set up with the costumers on the 20.6.17 12:00 at their place.
+ 
+
 ## Retrospective
 
 ## Next Iteration 
