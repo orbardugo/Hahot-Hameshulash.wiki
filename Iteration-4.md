@@ -10,6 +10,13 @@
 * export graph to pdf 
 * export the reports to PDF 
 
+New Goals after the meeting:
+
+* Adding count of rows in result table
+* Adding option to print ther reports
+* Adding total amount of arrivals query
+* Changing "city" query to "area" query
+* Adding percentage or\and count option to charts results
 
 ## Team Roles
 
