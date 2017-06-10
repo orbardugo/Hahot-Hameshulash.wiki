@@ -48,6 +48,12 @@ We got a final meeting set up with the costumers on the 20.6.17 12:00 at their p
 
 ## Retrospective
 
+Following the meeting we have few tasks to do again or fix:
+* Changing "city" query to "area" query
+* Adding percentage or\and count option to charts results
+* Adding count of rows in result table
+* Adding total amount of arrivals query
+
 ## Next Iteration 
 
 
