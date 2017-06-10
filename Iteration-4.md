@@ -8,6 +8,7 @@
    - on each queries 
    - check if the design is the same design on all computer(accord to the size)
 * export graph to pdf 
+* export the reports to PDF 
 
 
 ## Team Roles
