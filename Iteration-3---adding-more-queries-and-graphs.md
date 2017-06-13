@@ -29,6 +29,9 @@ link to the board [here](https://github.com/orbardugo/Hahot-Hameshulash/projects
 ## Summary 
 In the last iteration we did and completed all the tasks of the last iteration , we finished all the queries (of the last interation) and improved the design of the program.However we need to Add queries again and to improve the design (again).
 
+## Code R
+
+we need to add more comments to the code, there is an isuue [comments issue](https://github.com/orbardugo/Hahot-Hameshulash/issues/31)
 ## Retrospective
 
 ## Next Iteration 
