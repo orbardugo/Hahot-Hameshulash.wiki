@@ -31,7 +31,7 @@ In the last iteration we did and completed all the tasks of the last iteration ,
 
 ## Code Review
 
-we need to add more comments to the code, there is an isuue [comments issue](https://github.com/orbardugo/Hahot-Hameshulash/issues/31)
+we need to add more comments to the code, there is an issue [comments issue](https://github.com/orbardugo/Hahot-Hameshulash/issues/31)
 ## Retrospective
 
 ## Next Iteration 
