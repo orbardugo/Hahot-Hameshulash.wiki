@@ -27,6 +27,8 @@ This rule create a dynamicly work.
 link to issues [here ](https://github.com/orbardugo/Hahot-Hameshulash/issues)<br/>
 link to the board [here](https://github.com/orbardugo/Hahot-Hameshulash/projects/2)<br/>
 
+![project main page](http://i67.tinypic.com/ngr2py.png)
+![project main page](http://i65.tinypic.com/2640uac.png)
 
 ## Summary 
 In the last iteration we did and completed all the tasks of the last iteration , we finished all the queries (of the last interation) and improved the design of the program.However we need to Add queries again and to improve the design (again).
