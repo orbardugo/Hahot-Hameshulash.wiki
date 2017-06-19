@@ -7,9 +7,26 @@
 ![project main page](http://i66.tinypic.com/o0rx4k.png)
 ![project main page](http://i67.tinypic.com/ri6rr4.png)
 
+**How to generate query** :
+1. choose the wanted query from the list.
+2. Press "הוסף"
+3. Choose other queries as needed 
+4. press "חיפש"
+5. in order remove a query by mark it and press "הסר"
+6. in order to clear all queries press "אפס"<br>
+![project main page](http://i67.tinypic.com/egpjrp.png)
+<br>
+
+
+**How to generate graph** : (הצג שאילתה בגרף)
+1. choose the wanted queries .( מין/שימוש בסמים/ רקע וכו) <br>
+![שאילתות](http://i64.tinypic.com/30di0hv.png)
+2. choose the graph type. (עוגה/עמודות)
+3. press "הצג"
+4. in order to print the graph press the printer icon
+5. in order to show percentage and\or amounts: in"הצג לפי" choose "אחוזים" ,"יחידות" or "שניהם"
 
 **How to report on bug** : there are two ways to report on a bug: 
-
 1. for any issues in the product the user can report on it by sending email with the following information:<br>
 a. detailed explanations of the issue.<br>
 b. how to repreduce<br>
