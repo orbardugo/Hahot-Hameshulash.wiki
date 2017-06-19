@@ -54,7 +54,21 @@ Following the meeting we have few tasks to do again or fix:
 * Adding count of rows in result table
 * Adding total amount of arrivals query
 
+## Summary 
+In the last iteration we did and completed all the tasks of the last iteration ,we've added all queries that were missing, we added a graph results (cake or column graphs), added attendance range and improved the design of the program.However we need to Add queries again and to improve the design (again).
+
+## Code Review
+
+we need to add more comments to the code, there is an issue [comments issue](https://github.com/orbardugo/Hahot-Hameshulash/issues/31)
+## Retrospective
+
 ## Next Iteration 
+* Tests:
+   - on many queries combinations
+   - check if the design is the same design on all computer(accord to the size) - checked.
+
+* present the final version to the clients.
+
 
 
 
