@@ -31,7 +31,10 @@ link to the board [here](https://github.com/orbardugo/Hahot-Hameshulash/projects
 ## Summary 
 In the last iteration we did and completed all the tasks of the last iteration , we finished all the queries (of the last interation) and improved the design of the program.However we need to Add queries again and to improve the design (again).
 
-<a href="https://ibb.co/kk0JYF"><img src="https://preview.ibb.co/mJbstF/graph.jpg" alt="graph" border="0"></a>
+![project main page](http://i66.tinypic.com/o0rx4k.png)
+![project main page](http://i67.tinypic.com/ri6rr4.png)
+![project main page](http://i63.tinypic.com/2im146p.png)
+
 
 we met with the customers and we presented them the app, they were very Satisfied!
 they told us that the app is very simple to use even for people that no have any technical knowlage.
