@@ -4,7 +4,9 @@
 **How to install** : the product does not need any installaions, this is only an executable file that need to run. therefor tap twice on the icon.<br>
 
 **How to use** : once the app is on, the first thing that the user will see is path that the user need to enter to reach the XLSX file. the next page will be divided to two: the bottom part is where the user choose the queries he would like to have and in the upper part is where the output present(Graph or list).<br>
-[main capture]( http://i66.tinypic.com/o0rx4k.png )
+![project main page](http://i66.tinypic.com/o0rx4k.png)
+![project main page](http://i67.tinypic.com/ri6rr4.png)
+
 
 **How to report on bug** : there are two ways to report on a bug: 
 
