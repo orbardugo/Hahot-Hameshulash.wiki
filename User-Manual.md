@@ -25,7 +25,7 @@
 3. press "הצג"
 4. in order to print the graph press the printer icon
 5. in order to show percentage and\or amounts: in"הצג לפי" choose "אחוזים" ,"יחידות" or "שניהם"
-
+![שאילתות](http://i64.tinypic.com/2r7yp1y.png)
 **How to report on bug** : there are two ways to report on a bug: 
 1. for any issues in the product the user can report on it by sending email with the following information:<br>
 a. detailed explanations of the issue.<br>
