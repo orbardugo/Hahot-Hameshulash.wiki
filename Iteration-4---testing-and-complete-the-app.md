@@ -80,7 +80,13 @@ to the project and because in this iteration there is a lot of changes.
 we don't belive to give a scoring on tasks.
 In hindsight maybe we should have to use pace measurement.
 
-## Retrospective
+## Course and Project replication
+
+The three main lessons we have learned:
+
+1. we learned how to be conducted with the costumers, how to focus on the main requirements and to explain to the costumers about the technology to non-technical people.
+2. 
+
 
 ## Next Iteration 
 * Tests:
