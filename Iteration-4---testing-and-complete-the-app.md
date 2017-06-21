@@ -70,6 +70,16 @@ In the last iteration we did and completed all the tasks of the last iteration ,
 ## Code Review
 
 we need to add more comments to the code, there is an issue [comments issue](https://github.com/orbardugo/Hahot-Hameshulash/issues/31)
+
+## development process
+
+At the inception we planing the iterations length,
+in hindsight we think that we needed to give more time to iteration 0 and 1 because
+in this iterations we decided if the tools and the language that we choose to work with is appropriate
+to the project and because in this iteration there is a lot of changes.
+we don't belive to give a scoring on tasks.
+In hindsight maybe we should have to use pace measurement.
+
 ## Retrospective
 
 ## Next Iteration 
