@@ -85,7 +85,9 @@ In hindsight maybe we should have to use pace measurement.
 The three main lessons we have learned:
 
 1. we learned how to be conducted with the costumers, how to focus on the main requirements and to explain to the costumers about the technology to non-technical people.
-2. 
+2. Until this project we worked only on personal projects, in this project we learned to work together as a team,
+how to divide the work between us.
+3.
 
 
 ## Next Iteration 
