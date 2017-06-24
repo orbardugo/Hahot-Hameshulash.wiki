@@ -87,7 +87,8 @@ The three main lessons we have learned:
 1. we learned how to be conducted with the costumers, how to focus on the main requirements and to explain to the costumers about the technology to non-technical people.
 2. Until this project we worked only on personal projects, in this project we learned to work together as a team,
 how to divide the work between us.
-3.
+3.In this project we learn how to work with the github and how to implement all levels of project, from the planning over the documentation and finally the implementation of the project.
+4.In our project we worked with c#, for few of us it was a new language.
 
 
 ## Next Iteration 
